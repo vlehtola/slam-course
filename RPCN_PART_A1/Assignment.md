@@ -28,7 +28,7 @@ The report has a **page limit of 2 pages** and it must contain:
 
 Table 1: Report calculated bias and scale factor error values in Table 1, for each axis.
 
-Table 2 ( * ): In addition, estimate run-to-run bias and scale factor instability. Can we model or estimate other error sources? Is yes, please do so. If no, why not? (*: CBL students, see below)
+Table 2 ( * ): In addition, estimate run-to-run bias and scale factor instability. Can we model or estimate other error sources? Is yes, please do so. If no, why not? (*: PPD students, see below)
 
 Briefly discuss the results. Recommend calibration parameters for b_a,S_a,b_g,S_g that should be used for the IMU (=bias offset and scale factor error). For example, highlight these in the table 1 and explain the highlighting in the text. Use these to calibrate the IMU data for the followup task.
 
@@ -46,7 +46,7 @@ Part A1
 
 This section concerns only MROB students (especially with ASAI or HSAI specialization). Note: The following questions are designed to guide your thinking. If a technology (IMU, LiDAR, etc.) is not applicable to your robot design (applies to A,B,C), state this explicitly and justify why alternative approaches are sufficient. You will be graded on engineering reasoning, not on using specific sensors.  Both using and not using a particular sensor can be correct choices depending on your system requirements.
 
-Instead of (*), i.e. calculating run-to-run bias and scale factor instability, include the following into your CBL report (=not to `exercise#A1` report):
+Instead of (*), i.e. calculating run-to-run bias and scale factor instability, include the following into your PPD report (=not to `exercise#A1` report):
 
 * Identify your robot's localization and motion sensing requirements (accuracy, environment, dynamics)
 * Justify your chosen sensor approach

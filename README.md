@@ -16,7 +16,7 @@ This course repository is designed to introduce students to the fundamentals of 
   *  Coordinate transformations, including Euler angles, derivative of the rotation matrix, homogeneous coordinates (A2)
   *  Dead reckoning with IMU (A2)
   
-  Practical Application: An IMU can always be used, regardless of the application or the environment (urban, rural, underwater, airborne, space), and is therefore a valuable sensor. This exercise is about pedestrian localization in an indoor environment (without GPS), which is crucial for applications in wearable technology and mobile robots. CBL students will relate this task to their robot design.
+  Practical Application: An IMU can always be used, regardless of the application or the environment (urban, rural, underwater, airborne, space), and is therefore a valuable sensor. This exercise is about pedestrian localization in an indoor environment (without GPS), which is crucial for applications in wearable technology and mobile robots. PPD students will relate this task to their robot design.
 
 **Groupwork B**: 2D LIDAR-inertial SLAM with Cartographer
 - Objective: Students will capture data with a 2D Hokuyo LIDAR sensor and implement a basic SLAM system using Cartographer, an open-source SLAM framework. The exercise focuses on building 2D maps of indoor environments by processing LIDAR scans.

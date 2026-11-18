@@ -34,7 +34,7 @@ approaches are sufficient. You will be graded on engineering reasoning, not on u
 specific sensors. Both using and not using a particular sensor can be correct choices 
 depending on your system requirements.
 
-Instead of the groupwork exercise (*), include the following in your CBL report 
+Instead of the groupwork exercise (*), include the following in your PPD report 
 (=not in `exercise#B` report):
 
 * Identify your robot's environmental perception requirements (obstacle detection, 

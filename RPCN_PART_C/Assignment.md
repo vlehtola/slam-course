@@ -62,7 +62,7 @@ This section concerns only MROB students. Note: You will be graded on engineerin
 architecture. Both single-sensor and multi-sensor systems can be correct choices 
 depending on your requirements.
 
-Include in your CBL report:
+Include in your PPD report:
 
 * Describe your overall sensing architecture (single sensor, multiple independent 
   sensors, or fused sensors)
